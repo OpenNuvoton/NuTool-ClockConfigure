@@ -98,6 +98,7 @@ input {
 }
 
 .css_btn_class {
+	width: 120px;
 	font-size: 12px;
 	font-family: Arial;
 	font-weight: normal;
